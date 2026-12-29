@@ -1,0 +1,6 @@
+aws_region       = "ap-south-1"
+allowed_ssh_cidr = "123.201.215.151/32"
+project_name     = "three-tier-project"
+db_name          = "registrationdb"
+db_username      = "admin"
+db_password      = "rudrani23PG"
